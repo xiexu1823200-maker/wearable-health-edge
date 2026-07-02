@@ -1,0 +1,16 @@
+﻿.idea/
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+__MACOSX/
+
+data/
+results/models/
+*.pth
+*.pt
+*.onnx
+
+.env
+.venv/
+venv/
